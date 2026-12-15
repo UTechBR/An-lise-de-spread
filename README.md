@@ -1,2 +1,1 @@
-# An-lise-de-spread
-Analise de Spread contrato novo INSS  e CLT. 
+# analise de Spread - Principais convenios
